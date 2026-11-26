@@ -28,7 +28,7 @@ At 240 V the same wire and current drop half the percentage, so 12 AWG at 16 A a
 ## Check it yourself
 
 ```js
-import { voltageDrop, areaOf, feet } from 'electrician-calc-formulas';
+import { voltageDrop, areaOf, feet } from './src/index.js'; // from the repository root
 
 voltageDrop({ standard: 'nec', area: areaOf('10 AWG'), length: feet(100), amps: 16, volts: 120 });
 // { volts: 4.00, percent: 3.33, endVoltage: 116.0 }

@@ -32,7 +32,7 @@ At 30 m and 16 A the 2.5 mm² cable turns about 138 W into heat. A 4 mm² cable 
 ## Check it yourself
 
 ```js
-import { voltageDrop, maxLength } from 'electrician-calc-formulas';
+import { voltageDrop, maxLength } from './src/index.js'; // from the repository root
 
 voltageDrop({ area: 2.5, length: 30, amps: 16, volts: 230 }); // 8.64 V, 3.76 %
 maxLength({ area: 2.5, amps: 16, volts: 230, maxPercent: 3 }); // 24.0 m

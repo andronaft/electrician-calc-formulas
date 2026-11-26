@@ -43,7 +43,7 @@ Above 4/0 the sizes are in kcmil: 1 kcmil = 0.5067 mm², so 250 kcmil is 126.7 m
 ## Check it yourself
 
 ```js
-import { awgToMm2, areaOf, awgAtLeast, awgLabel, metricAtLeast } from 'electrician-calc-formulas';
+import { awgToMm2, areaOf, awgAtLeast, awgLabel, metricAtLeast } from './src/index.js'; // from the repository root
 
 awgToMm2(12);                 // 3.309
 areaOf('1/0');                // 53.475

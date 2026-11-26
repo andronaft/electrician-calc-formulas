@@ -22,7 +22,7 @@
 ## Check it yourself
 
 ```js
-import { voltageDrop, smallestSizeForDrop } from 'electrician-calc-formulas';
+import { voltageDrop, smallestSizeForDrop } from './src/index.js'; // from the repository root
 
 voltageDrop({ supply: 'dc', area: 4, length: 5, amps: 10, volts: 12 }); // 0.56 V, 4.69 %
 smallestSizeForDrop({ supply: 'dc', length: 5, amps: 10, volts: 12, maxPercent: 3 }).size; // 10

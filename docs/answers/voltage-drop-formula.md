@@ -41,7 +41,7 @@ This library uses 1.25 × the 20 °C resistivity for NEC work (copper 0.02155 Ω
 ## Check it yourself
 
 ```js
-import { voltageDrop } from 'electrician-calc-formulas';
+import { voltageDrop } from './src/index.js'; // from the repository root
 
 voltageDrop({ supply: 'three', area: 6, length: 60, amps: 32, volts: 400, pf: 0.85 });
 // { volts: 10.74, percent: 2.69, endVoltage: 389.3 }

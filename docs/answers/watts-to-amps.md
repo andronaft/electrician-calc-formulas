@@ -31,7 +31,7 @@ U = I × R and P = U × I. Give any two of volts, amps, ohms and watts and the o
 ## Check it yourself
 
 ```js
-import { currentFromPower, powerFromCurrent, ohmsLaw } from 'electrician-calc-formulas';
+import { currentFromPower, powerFromCurrent, ohmsLaw } from './src/index.js'; // from the repository root
 
 currentFromPower({ watts: 3500, volts: 230 });                              // 15.22
 currentFromPower({ supply: 'three', watts: 7500, volts: 400, pf: 0.85 });   // 12.74
