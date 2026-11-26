@@ -1,0 +1,18 @@
+{
+  "unit": "Ω·mm²/m",
+  "copper": {
+    "at_20C": 0.017241,
+    "iec_normal_service": 0.0225,
+    "nec_voltage_drop": 0.021551
+  },
+  "aluminium": {
+    "at_20C": 0.028264,
+    "iec_normal_service": 0.036,
+    "nec_voltage_drop": 0.03533
+  },
+  "reactance_ohm_per_m": 0.00008,
+  "sources": [
+    "IEC 60364-5-52 Annex G (normal service values, reactance 0.08 mΩ/m)",
+    "1.25 × ρ20 for NEC work, within 0.5 % of the usual K = 12.9 Ω·cmil/ft for copper"
+  ]
+}

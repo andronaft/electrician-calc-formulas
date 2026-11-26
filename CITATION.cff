@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Electrician calculator formulas: voltage drop, wire size, AWG to mm²"
+message: "If you use these formulas or answers, please credit them like this."
+type: software
+authors:
+  - name: "Dre Dev"
+    website: "https://zhukovskyi.space"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+url: "https://zhukovskyi.space/apps/electrician-calc/"
+repository-code: "https://github.com/andronaft/electrician-calc-formulas"
+keywords: [voltage drop, wire size, AWG, mm2, NEC, IEC 60364, electrician]

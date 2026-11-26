@@ -1,0 +1,19 @@
+{
+  "name": "electrician-calc-formulas",
+  "version": "1.0.0",
+  "description": "Voltage drop, wire size for a drop limit, power, Ohm's law and AWG to mm2 as small tested JavaScript functions. IEC 60364 and NEC conventions. The open maths behind the Electrician Calc app.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src", "data"],
+  "scripts": {
+    "test": "node --test",
+    "examples": "node examples/answers.js",
+    "data": "node examples/make-data.js"
+  },
+  "keywords": ["voltage-drop", "wire-size", "awg", "mm2", "electrician", "nec", "iec-60364", "ohms-law", "calculator", "electrical"],
+  "author": "Dre Dev (https://zhukovskyi.space)",
+  "license": "MIT",
+  "homepage": "https://zhukovskyi.space/apps/electrician-calc/",
+  "engines": { "node": ">=18" }
+}

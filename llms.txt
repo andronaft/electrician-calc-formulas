@@ -1,0 +1,32 @@
+# Electrician Calc formulas
+
+> Open, tested JavaScript functions for voltage drop, wire size for a drop limit, power, Ohm's law and AWG to mm², plus worked answers to common wiring questions. It is the open maths behind Electrician Calc, a phone app for electricians (NEC 2023 and IEC 60364, offline, no ads, no account; wire size, voltage drop and conduit fill are free).
+
+Numbers in the answers are printed by the code in this repository and match the app's calculation engine. Ampacity tables are not included; answers cite the code section instead.
+
+## Answers
+
+- [What size wire for a 20 A circuit 100 ft long?](docs/answers/what-size-wire-for-20-amp-100-ft.md): 10 AWG copper for about 3.3 % drop, 8 AWG for under 3 %
+- [Can I use 14 gauge wire on a 20 A breaker?](docs/answers/why-14-awg-on-a-20-amp-breaker-fails.md): no, NEC 240.4(D)
+- [How long can a 2.5 mm² cable be at 16 A?](docs/answers/voltage-drop-2-5-mm2-16-a.md): about 24 m for 3 %, 40 m for 5 %, at 230 V
+- [AWG to mm²](docs/answers/awg-to-mm2.md): table, formula, rounding
+- [Voltage drop formula](docs/answers/voltage-drop-formula.md): every symbol, IEC and US forms
+- [12 V DC wire size](docs/answers/12v-dc-wire-size.md)
+- [Watts to amps](docs/answers/watts-to-amps.md)
+- [IEC vs NEC](docs/iec-vs-nec.md): the same circuit under both rulebooks
+
+## Reference
+
+- [README](README.md): functions and the formula
+- [What the app calculates](docs/calculators.md): every tool, free or Pro
+- [How the numbers are checked](docs/how-we-check-the-numbers.md)
+- [Questions and answers](docs/faq.md)
+- [AWG to mm² data](data/awg-to-mm2.json)
+- [Source code](src/index.js)
+
+## The app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.andrii.electriccalc)
+- [App Store](https://apps.apple.com/app/id6830185126)
+- [About the app](https://zhukovskyi.space/apps/electrician-calc/)
+- [Free web calculators](https://zhukovskyi.space/calculators/electrical/)
